@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agência Criativa Web</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header class="cabecalho">
+        <div class="logo">
+            <h2>Criativa<span>Web</span></h2>
+        </div>
+        
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="menu-icon">&#9776;</label>
+        
+        <nav class="navegacao">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#sobre">Sobre Nós</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#depoimentos">Depoimentos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="home">
+        <div class="home-conteudo">
+            <h1>Transformamos sua visão em realidade digital</h1>
+            <p>Design moderno, desenvolvimento responsivo e foco em resultados para a sua marca.</p>
+            <a href="#contato" class="btn">Fale Conosco</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <h2>Sobre a Agência</h2>
+            <p>A Agência Criativa Web nasceu com o propósito de inovar no mercado digital. Unimos criatividade, tecnologia e estratégia para entregar projetos únicos e responsivos. Nossos valores são a transparência, a inovação constante e o compromisso com o sucesso dos nossos clientes.</p>
+            
+            <img 
+                src="https://via.placeholder.com/800x400" 
+                srcset="https://via.placeholder.com/400x200 400w, 
+                        https://via.placeholder.com/800x400 800w, 
+                        https://via.placeholder.com/1200x600 1200w" 
+                sizes="(max-width: 600px) 100vw, 80vw" 
+                alt="Equipe trabalhando na Agência Criativa Web" 
+                class="img-responsiva">
+        </div>
+    </section>
+
+    <section id="servicos" class="servicos">
+        <div class="container">
+            <h2>Nossos Serviços</h2>
+            <div class="grid-servicos">
+                <div class="card-servico">
+                    <h3>Design Gráfico</h3>
+                    <p>Criação de identidade visual, materiais publicitários e interfaces focadas na experiência do usuário.</p>
+                </div>
+                <div class="card-servico">
+                    <h3>Desenvolvimento Web</h3>
+                    <p>Sites responsivos, rápidos e otimizados, utilizando as melhores práticas do HTML5, CSS3 e JavaScript.</p>
+                </div>
+                <div class="card-servico">
+                    <h3>Branding</h3>
+                    <p>Gestão de marca para conectar sua empresa ao seu público-alvo com personalidade e propósito.</p>
+                </div>
+                <div class="card-servico">
+                    <h3>Marketing Digital</h3>
+                    <p>Estratégias de SEO, gestão de tráfego e conteúdo para alavancar a sua presença online.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="depoimentos" class="depoimentos">
+        <div class="container">
+            <h2>O que dizem nossos clientes</h2>
+            <div class="flex-depoimentos">
+                <blockquote class="card-depoimento">
+                    <p>"A Criativa Web mudou completamente a cara da nossa empresa na internet. As vendas aumentaram em 40%!"</p>
+                    <cite>- Maria Silva, CEO da LojaTech</cite>
+                </blockquote>
+                <blockquote class="card-depoimento">
+                    <p>"Atendimento impecável e design super moderno. O site ficou exatamente como queríamos e funciona perfeitamente no celular."</p>
+                    <cite>- João Carlos, Fundador da StartupX</cite>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="contato">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <div class="contato-wrapper">
+                <div class="info-contato">
+                    <h3>Nossos Dados</h3>
+                    <p><strong>Endereço:</strong> Av. da Inovação, 1000 - São Paulo, SP</p>
+                    <p><strong>Telefone:</strong> (11) 99999-9999</p>
+                    <p><strong>E-mail:</strong> ola@criativaweb.com</p>
+                </div>
+                <form class="form-contato">
+                    <input type="text" name="nome" placeholder="Seu Nome" required>
+                    <input type="email" name="email" placeholder="Seu E-mail" required>
+                    <textarea name="mensagem" rows="5" placeholder="Sua Mensagem" required></textarea>
+                    <button type="submit" class="btn">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="rodape">
+        <p>&copy; 2026 Agência Criativa Web. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>

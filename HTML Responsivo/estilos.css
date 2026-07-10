@@ -1,0 +1,330 @@
+/* ==========================================================================
+   Variáveis CSS para facilitar manutenção e identidade visual
+   ========================================================================== */
+   :root {
+    --cor-primaria: #2563eb;
+    --cor-secundaria: #1e40af;
+    --cor-texto: #334155;
+    --cor-texto-claro: #94a3b8;
+    --cor-fundo: #f8fafc;
+    --cor-branco: #ffffff;
+    --fonte-principal: 'Segoe UI', system-ui, sans-serif;
+}
+
+/* ==========================================================================
+   Reset Básico
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 100%; /* Base para uso de REM */
+}
+
+body {
+    font-family: var(--fonte-principal);
+    color: var(--cor-texto);
+    background-color: var(--cor-fundo);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 0;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: var(--cor-secundaria);
+}
+
+.img-responsiva {
+    max-width: 100%;
+    height: auto;
+    border-radius: 0.5rem;
+    margin-top: 2rem;
+    display: block;
+}
+
+/* ==========================================================================
+   Cabeçalho e Navegação (FLEXBOX)
+   ========================================================================== */
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 5%;
+    background-color: var(--cor-branco);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo h2 {
+    margin: 0;
+    font-size: 1.8rem;
+    color: var(--cor-texto);
+}
+
+.logo span {
+    color: var(--cor-primaria);
+}
+
+.navegacao ul {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.navegacao a {
+    text-decoration: none;
+    color: var(--cor-texto);
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+.navegacao a:hover {
+    color: var(--cor-primaria);
+}
+
+/* Controle do Menu Hambúrguer */
+.menu-toggle, .menu-icon {
+    display: none;
+}
+
+/* ==========================================================================
+   Seção Home (FLEXBOX + UNIDADES RELATIVAS VH/VW)
+   ========================================================================== */
+.home {
+    height: 90vh; /* Ocupa 90% da altura da tela */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, var(--cor-primaria), var(--cor-secundaria));
+    color: var(--cor-branco);
+    padding: 0 2vw;
+}
+
+.home h1 {
+    font-size: clamp(2.5rem, 5vw, 4rem); /* Responsivo e flexível */
+    margin-bottom: 1rem;
+}
+
+.home p {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.btn {
+    display: inline-block;
+    padding: 1rem 2rem;
+    background-color: var(--cor-branco);
+    color: var(--cor-primaria);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 0.5rem;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    font-size: 1.1rem;
+}
+
+.btn:hover {
+    background-color: #f1f5f9;
+    transform: translateY(-3px);
+}
+
+/* ==========================================================================
+   Seção Sobre Nós
+   ========================================================================== */
+.sobre p {
+    font-size: 1.125rem; /* 18px */
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* ==========================================================================
+   Seção Serviços (CSS GRID + UNIDADES FR)
+   ========================================================================== */
+.servicos {
+    background-color: var(--cor-branco);
+}
+
+.grid-servicos {
+    display: grid;
+    /* Cria colunas que se ajustam automaticamente ao espaço */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.card-servico {
+    background-color: var(--cor-fundo);
+    padding: 2.5rem 1.5rem;
+    border-radius: 0.5rem;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s;
+}
+
+.card-servico:hover {
+    transform: translateY(-5px);
+}
+
+.card-servico h3 {
+    color: var(--cor-primaria);
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+/* ==========================================================================
+   Seção Depoimentos (FLEXBOX)
+   ========================================================================== */
+.flex-depoimentos {
+    display: flex;
+    flex-wrap: wrap; /* Permite que quebre linha se não couber */
+    justify-content: center;
+    gap: 2rem;
+}
+
+.card-depoimento {
+    background-color: var(--cor-branco);
+    padding: 2rem;
+    border-left: 4px solid var(--cor-primaria);
+    border-radius: 0 0.5rem 0.5rem 0;
+    max-width: 450px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.card-depoimento p {
+    font-style: italic;
+    margin-bottom: 1rem;
+}
+
+.card-depoimento cite {
+    font-weight: bold;
+    color: var(--cor-primaria);
+}
+
+/* ==========================================================================
+   Seção Contato (CSS GRID para divisão)
+   ========================================================================== */
+.contato-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 3rem;
+    background-color: var(--cor-branco);
+    padding: 3rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.info-contato p {
+    margin-bottom: 1rem;
+}
+
+.form-contato {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-contato input,
+.form-contato textarea {
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 0.5rem;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.form-contato input:focus,
+.form-contato textarea:focus {
+    outline: none;
+    border-color: var(--cor-primaria);
+}
+
+.form-contato .btn {
+    background-color: var(--cor-primaria);
+    color: var(--cor-branco);
+    align-self: flex-start;
+}
+
+.form-contato .btn:hover {
+    background-color: var(--cor-secundaria);
+}
+
+/* ==========================================================================
+   Rodapé
+   ========================================================================== */
+.rodape {
+    text-align: center;
+    padding: 2rem;
+    background-color: var(--cor-texto);
+    color: var(--cor-branco);
+}
+
+/* ==========================================================================
+   Media Queries (RESPONSIVIDADE)
+   ========================================================================== */
+@media (max-width: 768px) {
+    /* Exibe o ícone do menu hambúrguer */
+    .menu-icon {
+        display: block;
+        font-size: 2rem;
+        cursor: pointer;
+        color: var(--cor-texto);
+    }
+
+    /* Esconde o menu por padrão no mobile */
+    .navegacao {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--cor-branco);
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .navegacao ul {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .navegacao a {
+        display: block;
+        padding: 1.5rem;
+        border-bottom: 1px solid #f1f5f9;
+        text-align: center;
+    }
+
+    /* Mostra o menu quando o checkbox está marcado (Hack sem JS) */
+    .menu-toggle:checked ~ .navegacao {
+        display: block;
+    }
+
+    /* Ajuste do grid de contato para empilhar em telas menores */
+    .contato-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+}
