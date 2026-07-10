@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo de Adivinhação</title>
+    
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        
+        .container {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            max-width: 400px;
+            width: 100%;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .instrucoes {
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        input[type="number"] {
+            width: 60%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+            margin-right: 10px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #218838;
+        }
+        
+        button:disabled {
+            background-color: #ccc;
+            cursor: not-allowed;
+        }
+
+        #mensagem {
+            font-weight: bold;
+            margin-top: 20px;
+            min-height: 24px; /* Evita que o layout pule */
+        }
+
+        #tentativasTexto {
+            margin-top: 15px;
+            font-size: 14px;
+            color: #555;
+        }
+
+        .cor-sucesso { color: #28a745; }
+        .cor-erro { color: #dc3545; }
+        .cor-dica { color: #007bff; }
+        .cor-aviso { color: #fd7e14; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Jogo de Adivinhação</h1>
+        <p class="instrucoes">Tente adivinhar o número secreto entre 1 e 100! Você tem um limite de tentativas.</p>
+        
+        <div>
+            <input type="number" id="palpite" min="1" max="100" placeholder="Digite seu palpite">
+            <button id="btnChutar" onclick="verificarPalpite()">Chutar</button>
+        </div>
+        
+        <p id="mensagem"></p>
+        <p id="tentativasTexto">Tentativas restantes: <span id="tentativas"></span></p>
+    </div>
+
+    <script>
+        // Variáveis de estado do jogo
+        let numeroSecreto;
+        let tentativasRestantes;
+        let jogoAtivo;
+
+        // Inicializa o jogo ao carregar a página
+        function iniciarJogo() {
+            numeroSecreto = Math.floor(Math.random() * 100) + 1; // Gera número entre 1 e 100
+            tentativasRestantes = 10;
+            jogoAtivo = true;
+            
+            atualizarTela();
+            document.getElementById("mensagem").textContent = "";
+            document.getElementById("palpite").disabled = false;
+            document.getElementById("btnChutar").disabled = false;
+            document.getElementById("palpite").value = "";
+        }
+
+        // Função chamada ao clicar no botão "Chutar"
+        function verificarPalpite() {
+            if (!jogoAtivo) return;
+
+            let inputElement = document.getElementById("palpite");
+            let palpite = parseInt(inputElement.value);
+            let msgElement = document.getElementById("mensagem");
+
+            // Validação de entrada
+            if (isNaN(palpite) || palpite < 1 || palpite > 100) {
+                msgElement.textContent = "Por favor, insira um número válido entre 1 e 100.";
+                msgElement.className = "cor-aviso";
+                return;
+            }
+
+            // Decrementa o contador
+            tentativasRestantes--;
+            atualizarTela();
+
+            // Lógica principal de comparação
+            if (palpite === numeroSecreto) {
+                msgElement.textContent = "🎉 Você acertou! O número secreto era " + numeroSecreto + ".";
+                msgElement.className = "cor-sucesso";
+                finalizarJogo();
+            } else if (tentativasRestantes === 0) {
+                msgElement.textContent = "💀 Você perdeu! O número secreto era " + numeroSecreto + ".";
+                msgElement.className = "cor-erro";
+                finalizarJogo();
+            } else if (palpite < numeroSecreto) {
+                msgElement.textContent = "O número secreto é MAIOR que " + palpite + ".";
+                msgElement.className = "cor-dica";
+            } else {
+                msgElement.textContent = "O número secreto é MENOR que " + palpite + ".";
+                msgElement.className = "cor-dica";
+            }
+
+            // Prepara o input para o próximo palpite
+            inputElement.value = "";
+            inputElement.focus();
+        }
+
+        // Atualiza o texto de tentativas na tela
+        function atualizarTela() {
+            document.getElementById("tentativas").textContent = tentativasRestantes;
+        }
+
+        // Bloqueia as interações quando o jogo acaba
+        function finalizarJogo() {
+            jogoAtivo = false;
+            document.getElementById("palpite").disabled = true;
+            document.getElementById("btnChutar").disabled = true;
+        }
+
+        // Executa a inicialização assim que o script é lido
+        iniciarJogo();
+
+        // Extra: Permite usar a tecla "Enter" para chutar
+        document.getElementById("palpite").addEventListener("keypress", function(event) {
+            if (event.key === "Enter") {
+                verificarPalpite();
+            }
+        });
+    </script>
+</body>
+</html>
