@@ -1,0 +1,157 @@
+@use 'variaveis' as v;
+@use 'mixins' as m;
+
+// Botões
+.button {
+    display: inline-block;
+    padding: calc(v.$spacing-base / 2) v.$spacing-base; // Operador 
+    font-weight: bold;
+    border-radius: 0.5rem;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.3s, transform 0.2s;
+    font-size: 1.1rem;
+
+    // Modificador BEM aninhado (&--primary => .button--primary)
+    &--primary {
+        background-color: v.$color-primary;
+        color: v.$color-white;
+
+        &:hover {
+            background-color: v.$color-secondary;
+            transform: translateY(-3px);
+        }
+    }
+}
+
+// Tratamento específico do botão dentro do hero
+.hero .button--primary {
+    background-color: v.$color-white;
+    color: v.$color-primary;
+
+    &:hover {
+        background-color: #f1f5f9;
+    }
+}
+
+// Cards
+.card {
+    background-color: v.$color-bg;
+    padding: calc(v.$spacing-base * 1.25) calc(v.$spacing-base * 0.75);
+    border-radius: 0.5rem;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s;
+
+    &:hover {
+        transform: translateY(-5px);
+    }
+
+    &__title {
+        color: v.$color-primary;
+        margin-bottom: calc(v.$spacing-base / 2);
+        font-size: 1.5rem;
+    }
+}
+
+// Logo
+.logo {
+    &__title {
+        font-size: 1.8rem;
+        color: v.$color-text;
+    }
+
+    &__highlight {
+        color: v.$color-primary;
+    }
+}
+
+// Navegação (Menu)
+.nav {
+    &__list {
+        display: flex;
+        list-style: none;
+        gap: v.$spacing-base;
+
+        @include m.respond-to-tablet {
+            flex-direction: column;
+            gap: 0;
+        }
+    }
+
+    &__link {
+        text-decoration: none;
+        color: v.$color-text;
+        font-weight: 600;
+        font-size: 1.1rem;
+        transition: color 0.3s ease;
+
+        &:hover {
+            color: v.$color-primary;
+        }
+
+        @include m.respond-to-tablet {
+            display: block;
+            padding: 1.5rem;
+            border-bottom: 1px solid v.$color-bg;
+            text-align: center;
+        }
+    }
+}
+
+// Depoimentos
+.testimonial {
+    background-color: v.$color-white;
+    padding: v.$spacing-base;
+    border-left: 4px solid v.$color-primary;
+    border-radius: 0 0.5rem 0.5rem 0;
+    max-width: 450px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+    &__quote {
+        font-style: italic;
+        margin-bottom: calc(v.$spacing-base / 2);
+    }
+
+    &__author {
+        font-weight: bold;
+        color: v.$color-primary;
+    }
+}
+
+// Formulários e Contato
+.contact-info {
+    &__title {
+        margin-bottom: 1.5rem;
+        color: v.$color-primary;
+    }
+    &__item {
+        margin-bottom: 1rem;
+    }
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+
+    &__input,
+    &__textarea {
+        width: 100%;
+        padding: 1rem;
+        border: 1px solid v.$color-border;
+        border-radius: 0.5rem;
+        font-family: inherit;
+        font-size: 1rem;
+
+        &:focus {
+            outline: none;
+            border-color: v.$color-primary;
+        }
+    }
+
+    &__submit {
+        align-self: flex-start;
+    }
+}

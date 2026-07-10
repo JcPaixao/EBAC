@@ -1,0 +1,5 @@
+// Importa todos os partials utilizando a regra moderna do SASS (@use)
+// A ordem importa: base precisa vir antes de layout e componentes.
+@use 'base';
+@use 'layout';
+@use 'componentes';

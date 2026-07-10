@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agência Criativa Web - BEM</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <h2 class="logo__title">Criativa<span class="logo__highlight">Web</span></h2>
+        </div>
+        
+        <input type="checkbox" id="menu-toggle" class="header__toggle">
+        <label for="menu-toggle" class="header__icon">&#9776;</label>
+        
+        <nav class="nav header__nav">
+            <ul class="nav__list">
+                <li class="nav__item"><a class="nav__link" href="#home">Home</a></li>
+                <li class="nav__item"><a class="nav__link" href="#sobre">Sobre Nós</a></li>
+                <li class="nav__item"><a class="nav__link" href="#servicos">Serviços</a></li>
+                <li class="nav__item"><a class="nav__link" href="#depoimentos">Depoimentos</a></li>
+                <li class="nav__item"><a class="nav__link" href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero__content">
+            <h1 class="hero__title">Transformamos sua visão em realidade digital</h1>
+            <p class="hero__text">Design moderno, desenvolvimento responsivo e foco em resultados para a sua marca.</p>
+            <a href="#contato" class="button button--primary">Fale Conosco</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="section">
+        <div class="container">
+            <h2 class="section__title">Sobre a Agência</h2>
+            <p class="section__text section__text--center">A Agência Criativa Web nasceu com o propósito de inovar no mercado digital. Unimos criatividade, tecnologia e estratégia para entregar projetos únicos e responsivos. Nossos valores são a transparência, a inovação constante e o compromisso com o sucesso dos nossos clientes.</p>
+            
+            <img 
+                src="https://via.placeholder.com/800x400" 
+                srcset="https://via.placeholder.com/400x200 400w, 
+                        https://via.placeholder.com/800x400 800w, 
+                        https://via.placeholder.com/1200x600 1200w" 
+                sizes="(max-width: 600px) 100vw, 80vw" 
+                alt="Equipe trabalhando" 
+                class="image image--responsive section__image">
+        </div>
+    </section>
+
+    <section id="servicos" class="section section--bg-white">
+        <div class="container">
+            <h2 class="section__title">Nossos Serviços</h2>
+            <div class="grid grid--cols-4">
+                <div class="card">
+                    <h3 class="card__title">Design Gráfico</h3>
+                    <p class="card__text">Criação de identidade visual, materiais publicitários e interfaces focadas na experiência do usuário.</p>
+                </div>
+                <div class="card">
+                    <h3 class="card__title">Desenvolvimento Web</h3>
+                    <p class="card__text">Sites responsivos, rápidos e otimizados, utilizando as melhores práticas do HTML5, CSS3 e JavaScript.</p>
+                </div>
+                <div class="card">
+                    <h3 class="card__title">Branding</h3>
+                    <p class="card__text">Gestão de marca para conectar sua empresa ao seu público-alvo com personalidade e propósito.</p>
+                </div>
+                <div class="card">
+                    <h3 class="card__title">Marketing Digital</h3>
+                    <p class="card__text">Estratégias de SEO, gestão de tráfego e conteúdo para alavancar a sua presença online.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="depoimentos" class="section">
+        <div class="container">
+            <h2 class="section__title">O que dizem nossos clientes</h2>
+            <div class="grid grid--flex-center">
+                <blockquote class="testimonial">
+                    <p class="testimonial__quote">"A Criativa Web mudou completamente a cara da nossa empresa na internet. As vendas aumentaram em 40%!"</p>
+                    <cite class="testimonial__author">- Maria Silva, CEO da LojaTech</cite>
+                </blockquote>
+                <blockquote class="testimonial">
+                    <p class="testimonial__quote">"Atendimento impecável e design super moderno. O site ficou exatamente como queríamos e funciona perfeitamente no celular."</p>
+                    <cite class="testimonial__author">- João Carlos, Fundador da StartupX</cite>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="section section--bg-white">
+        <div class="container">
+            <h2 class="section__title">Entre em Contato</h2>
+            <div class="grid grid--cols-2-uneven">
+                <div class="contact-info">
+                    <h3 class="contact-info__title">Nossos Dados</h3>
+                    <p class="contact-info__item"><strong>Endereço:</strong> Av. da Inovação, 1000 - São Paulo, SP</p>
+                    <p class="contact-info__item"><strong>Telefone:</strong> (11) 99999-9999</p>
+                    <p class="contact-info__item"><strong>E-mail:</strong> ola@criativaweb.com</p>
+                </div>
+                <form class="form">
+                    <input type="text" class="form__input" placeholder="Seu Nome" required>
+                    <input type="email" class="form__input" placeholder="Seu E-mail" required>
+                    <textarea class="form__textarea" rows="5" placeholder="Sua Mensagem" required></textarea>
+                    <button type="submit" class="button button--primary form__submit">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p class="footer__text">&copy; 2026 Agência Criativa Web. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>

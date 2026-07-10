@@ -1,0 +1,14 @@
+// Mixin 1: Estrutura flexível para centralizar conteúdo
+@mixin flex-center($direction: row) {
+    display: flex;
+    flex-direction: $direction;
+    justify-content: center;
+    align-items: center;
+}
+
+// Mixin 2: Responsividade simplificada (Media Queries)
+@mixin respond-to-tablet {
+    @media (max-width: 768px) {
+        @content;
+    }
+}
