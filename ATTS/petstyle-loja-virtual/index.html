@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pet&amp;Style - Loja para Pets</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-amber-50 text-slate-800 font-sans antialiased">
+
+  <header class="bg-white border-b border-amber-100 sticky top-0 z-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <a href="#inicio" class="flex items-center gap-2 text-2xl font-bold text-orange-600">
+        <span class="w-9 h-9 rounded-full bg-orange-100 flex items-center justify-center text-lg">🐾</span>
+        <span>Pet&amp;Style</span>
+      </a>
+
+      <nav class="flex flex-wrap items-center justify-center gap-4 sm:gap-6 text-sm md:text-base font-medium text-slate-600">
+        <a href="#inicio" class="hover:text-orange-600 transition">Início</a>
+        <a href="#produtos" class="hover:text-orange-600 transition">Produtos</a>
+        <a href="#depoimentos" class="hover:text-orange-600 transition">Depoimentos</a>
+        <a href="#contato" class="hover:text-orange-600 transition">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="max-w-6xl mx-auto px-4 sm:px-6 py-12 md:py-20">
+      <div class="flex flex-col-reverse md:flex-row items-center gap-8 lg:gap-12">
+        <div class="w-full md:w-1/2 text-center md:text-left">
+          <span class="inline-block bg-orange-100 text-orange-700 text-xs sm:text-sm font-semibold px-3 py-1 rounded-full mb-4">
+            Conforto e estilo para o seu melhor amigo
+          </span>
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 leading-tight mb-4">
+            Tudo o que seu pet ama, em um só lugar
+          </h1>
+          <p class="text-base sm:text-lg text-slate-600 mb-6">
+            Camas, roupas, acessórios e brinquedos selecionados para deixar o dia a dia do seu cão ou gato mais feliz e cheio de personalidade.
+          </p>
+          <a
+            href="#produtos"
+            class="inline-block bg-orange-500 hover:bg-orange-600 text-white font-semibold px-6 py-3 rounded-lg shadow transition"
+          >
+            Ver produtos
+          </a>
+        </div>
+
+        <div class="w-full md:w-1/2">
+          <img
+            src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=900&q=80"
+            alt="Cachorro estiloso usando camiseta amarela"
+            class="w-full h-64 sm:h-80 lg:h-96 object-cover rounded-2xl shadow-lg"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section id="produtos" class="bg-white py-12 md:py-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center mb-10">
+          <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">Nossos Produtos</h2>
+          <p class="text-slate-600 mt-2">Destaques pensados para o conforto e a diversão do seu pet.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <article class="bg-amber-50/60 border border-amber-100 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+            <img
+              src="https://images.unsplash.com/photo-1591946614720-90a587da4a36?auto=format&fit=crop&w=600&q=80"
+              alt="Cama aconchegante para pets"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-4 flex flex-col flex-1">
+              <h3 class="text-lg font-semibold text-slate-900">Cama Nuvem Macia</h3>
+              <p class="text-sm text-slate-600 mt-1 flex-1">Tecido antialérgico lavável, ideal para noites tranquilas.</p>
+              <p class="text-lg font-bold text-orange-600 mt-4">R$ 149,90</p>
+            </div>
+          </article>
+
+          <article class="bg-amber-50/60 border border-amber-100 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+            <img
+              src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=600&q=80"
+              alt="Roupinha confortável para cachorro"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-4 flex flex-col flex-1">
+              <h3 class="text-lg font-semibold text-slate-900">Jaqueta Pet Style</h3>
+              <p class="text-sm text-slate-600 mt-1 flex-1">Protege nos dias frios com acabamento leve e confortável.</p>
+              <p class="text-lg font-bold text-orange-600 mt-4">R$ 89,90</p>
+            </div>
+          </article>
+
+          <article class="bg-amber-50/60 border border-amber-100 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+            <img
+              src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&w=600&q=80"
+              alt="Brinquedo interativo para cães"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-4 flex flex-col flex-1">
+              <h3 class="text-lg font-semibold text-slate-900">Kit Brinquedos Diversão</h3>
+              <p class="text-sm text-slate-600 mt-1 flex-1">Estimula o gasto de energia e fortalece o vínculo no dia a dia.</p>
+              <p class="text-lg font-bold text-orange-600 mt-4">R$ 59,90</p>
+            </div>
+          </article>
+
+          <article class="bg-amber-50/60 border border-amber-100 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+            <img
+              src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=600&q=80"
+              alt="Coleira estilosa para gatos e cães"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-4 flex flex-col flex-1">
+              <h3 class="text-lg font-semibold text-slate-900">Coleira Confort Plus</h3>
+              <p class="text-sm text-slate-600 mt-1 flex-1">Ajuste seguro e design moderno para passeios cheios de estilo.</p>
+              <p class="text-lg font-bold text-orange-600 mt-4">R$ 44,90</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="depoimentos" class="max-w-6xl mx-auto px-4 sm:px-6 py-12 md:py-16">
+      <div class="text-center mb-10">
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">O que dizem nossos clientes</h2>
+        <p class="text-slate-600 mt-2">Quem compra na Pet&amp;Style aprova e recomenda.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <blockquote class="bg-white border border-amber-100 rounded-xl p-6 shadow-sm">
+          <p class="text-slate-700 italic">"A cama nuvem chegou super rápido e o Thor não sai mais de cima. Qualidade excelente!"</p>
+          <footer class="mt-4 text-sm font-semibold text-orange-600">— Mariana Souza</footer>
+        </blockquote>
+
+        <blockquote class="bg-white border border-amber-100 rounded-xl p-6 shadow-sm">
+          <p class="text-slate-700 italic">"Comprei a jaqueta para o inverno e vestiu perfeitamente. Atendimento muito atencioso."</p>
+          <footer class="mt-4 text-sm font-semibold text-orange-600">— Lucas Almeida</footer>
+        </blockquote>
+
+        <blockquote class="bg-white border border-amber-100 rounded-xl p-6 shadow-sm">
+          <p class="text-slate-700 italic">"Meus gatos amaram a coleira e os brinquedos. Virou minha loja favorita para pets!"</p>
+          <footer class="mt-4 text-sm font-semibold text-orange-600">— Fernanda Lima</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <section id="contato" class="bg-white border-t border-amber-100 py-12 md:py-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
+          <div>
+            <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">Fale com a gente</h2>
+            <p class="text-slate-600 mt-3 mb-6">
+              Tem alguma dúvida sobre tamanhos, entrega ou pedidos? Envie uma mensagem ou entre em contato pelos nossos canais.
+            </p>
+            <div class="space-y-3 text-slate-700">
+              <p><strong class="text-slate-900">E-mail:</strong> contato@petstyle.com.br</p>
+              <p><strong class="text-slate-900">Telefone:</strong> (11) 99999-8888</p>
+              <p><strong class="text-slate-900">Horário:</strong> Segunda a Sábado, das 9h às 19h</p>
+            </div>
+          </div>
+
+          <form class="bg-amber-50/70 border border-amber-100 rounded-xl p-6 space-y-4">
+            <div>
+              <label for="nome" class="block text-sm font-medium text-slate-700 mb-1">Nome</label>
+              <input
+                id="nome"
+                type="text"
+                placeholder="Seu nome"
+                required
+                class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-orange-400"
+              />
+            </div>
+
+            <div>
+              <label for="email" class="block text-sm font-medium text-slate-700 mb-1">E-mail</label>
+              <input
+                id="email"
+                type="email"
+                placeholder="voce@email.com"
+                required
+                class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-orange-400"
+              />
+            </div>
+
+            <div>
+              <label for="mensagem" class="block text-sm font-medium text-slate-700 mb-1">Mensagem</label>
+              <textarea
+                id="mensagem"
+                rows="4"
+                placeholder="Escreva sua mensagem..."
+                required
+                class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-orange-400"
+              ></textarea>
+            </div>
+
+            <button
+              type="submit"
+              class="w-full sm:w-auto bg-orange-500 hover:bg-orange-600 text-white font-semibold px-6 py-2.5 rounded-lg transition"
+            >
+              Enviar mensagem
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-slate-900 text-slate-300 py-6">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 text-center text-sm">
+      <p>&copy; 2026 Pet&amp;Style. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
